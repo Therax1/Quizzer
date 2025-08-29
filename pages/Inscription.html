@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="relative bg-original flex justify-center items-center text-white">
+    
+    <h1 class="title absolute top-12 text-6xl poppins">Quizzer</h1>
+    
+    <div class="flex flex-col gap-3 items-center text-center">
+        <label class="text-xl lg:text-2xl" for="username">Renseignez votre pseudo :</label>
+        <form class="space-y-4">
+            <div class="relative">
+                <input name="username" class="p-3 px-12 font-semibold lg:px-48 rounded-lg text-center outline-none bg-[var(--card)]" type="text" id="name">
+                <p class="bg-[var(--blue)] poppins rounded-full absolute size-7 flex justify-center items-center opacity-[0.5] top-1/2 -right-2 -translate-x-1/2 -translate-y-1/2">i</p>
+            </div>
+            <button type="submit" id="startBtn" class="p-2 lg:px-8 rounded-lg bg-[var(--blue)] montserrat" >Lancer</button>
+        </form>
+    </div>
+
+
+    <div class="hidden bg-white text-black rounded-md absolute p-24 montserrat flex justify-center items-center">
+        <svg class="absolute top-4 right-4" xmlns="http://www.w3.org/2000/svg" height="32px" viewBox="0 -960 960 960" width="32px" fill="#000000"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
+        <p>
+            Bah y'a rien
+        </p>
+    </div>
+
+    <p class="absolute montserrat text-xs bottom-4">Développée par <a class="credit" href="#">Theranxe</a></p>
+    <script type="module" src="../js/inscription.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzer</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body class="bg-dashboard relative flex flex-col justify-center gap-8 items-center text-white">
+    
+    <h1 class="title absolute top-12 text-2xl lg:text-6xl poppins">Tableau des scores</h1>
+
+    <div id="finalScoreTemplate" class="bg-white text-black text-center relative lg:p-6 p-4 w-72 lg:w-[32rem] rounded-lg space-y-6">
+        
+        <h2 class="text-2xl underline font-semibold lg:text-4xl poppins">Score Quizzer</h2>
+        
+        <p id="scoreElement" class="text-2xl lg:text-4xl text-red-500 font-extrabold montserrat"></p>
+        
+        <div class="flex justify-between items-center">
+            <div>
+                <h2 class="poppins font-semibold underline text-sm lg:text-lg">Participant(e)</h2>
+                <p id="Participant" class="text-xs font-medium montserrat lg:text-sm"></p>
+            </div>
+            
+            <div>
+                <h2 class="poppins font-semibold underline text-sm lg:text-lg">CEO de Quizzer</h2>
+                <p  class="text-xs font-medium montserrat lg:text-sm">theranxe</p>
+            </div>
+        </div>
+    </div>
+    
+    <button id="download" class="px-12 py-4 blue rounded-lg font-semibold">
+        <span>Cliquez ici pour télécharger</span>
+    </button>
+
+    
+    <p class="absolute montserrat text-xs bottom-4">Développée par <a class="credit" href="#">Theranxe</a></p>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

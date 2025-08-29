@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="bg-original relative p-4 flex flex-col justify-around items-center text-white">
+
+    <h1 class="title lg:text-4xl text-3xl poppins">Score : 0 points</h1>
+    
+    <div class=" flex flex-col gap-6">
+        
+        <input type="range" name="" id="timer-bar" value="100" max="100" min="0">
+        
+
+        <div id="question-card" class="p-8 py-6 lg:size-[32rem] w-[19rem] rounded-xl text-center flex flex-col space-y-4 lg:justify-around">
+            <h4 id="q" class="mochiy"></h4>
+            <img id="img" class="rounded-lg w-72 self-center" src="" alt="">
+            
+            <div class="montserrat space-y-4 text-sm font-bold">
+                <div class="flex gap-2 lg:justify-between lg:gap-6">
+                    <button id="answer-1" class="blue p-1 w-[50%] h-12 rounded-lg">
+                        <span id="r1"></span>
+                    </button>
+                    <button id="answer-2" class="green p-1 w-[50%] h-12 rounded-lg">
+                        <span id="r2"></span>
+                    </button>
+                </div>
+                <div class="flex gap-2 lg:justify-between lg:gap-6">
+                    <button id="answer-3" class="jaune p-1 w-[50%] h-12 rounded-lg">
+                        <span id="r3"></span>
+                    </button>
+                    <button id="answer-4" class="red p-1 w-[50%] h-12 rounded-lg">
+                        <span id="r4"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="result-message" class="mt-4 text-lg font-bold hidden"></div>
+
+    <p class="montserrat text-xs">Développée par <a class="credit" href="#">Theranxe</a></p>
+
+    <script type="module" src="../js/questions.js"></script>
+</body>
+</html>
